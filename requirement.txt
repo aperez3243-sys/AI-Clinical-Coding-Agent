@@ -1,0 +1,19 @@
+# Clinical Coding Agent | Google Colab
+# Install in a Colab cell with %pip install -r /content/requirements.txt
+# Colab provides google.colab. The benchmark module comes from ICD25.zip.
+# System tools required separately: pdftotext (poppler-utils) and unzip.
+
+# Reference data and retrieval
+pandas
+chromadb>=1.0
+sentence-transformers
+tqdm
+
+# Gemini client, configuration and structured output
+google-genai
+python-dotenv
+pydantic>=2
+
+# Interactive review panel and notebook output
+ipywidgets
+ipython
